@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUDS</title>
+
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <div class="crud">
+<div class="head">
+<h2>CRUDS</h2>
+<p>THE CRUDS PROGRAME</p>
+</div>
+
+
+
+<div class="inputs">
+<input type="text" id="title" placeholder="title">
+<div class="price">
+<input onkeyup = "gettotal()" type="number" id="price" placeholder="price" >
+<input onkeyup = "gettotal()" type="number" id="taxes" placeholder="taxes">
+<input onkeyup = "gettotal()" type="number" id="ads" placeholder="ads">
+<input onkeyup = "gettotal()" type="number" id="discount" placeholder="discount">
+<small id="total"></small>
+</div>
+<input type="number" id="count" placeholder="count">
+<input type="text" id="category" placeholder="category">
+<button  id="creat">create</button>
+</div>
+
+
+<div class="outputs">
+    <div class="searchblock">
+<input type="text" id="search"  onkeyup="searchByValue(this.value)" placeholder="srarch">
+<div id="btnsearch">
+    <button id="searchname" onclick="selectmood(this.id)" >search by name</button>
+    <button id="searchcatagory" onclick="selectmood(this.id)" >search by catagory</button>
+</div>
+</div>
+
+<div id="deleatall">
+
+
+</div>
+
+<table>
+    <tr>
+        <th>id</th>
+        <th> name</th>
+        <th>price</th>
+        <th>texas</th>
+        <th>ads</th>
+        <th>discount</th>
+        <th>catogery</th>
+        <th>update</th>
+        <th>deleat</th>
+    </tr>
+    <tbody id="tbody">
+      
+  
+            
+    </tbody>
+</table>
+
+
+
+
+</div>
+
+
+        </div>
+
+    </body>
+<script src="main.js"></script>
+
+</html>
